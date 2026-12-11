@@ -1,30 +1,28 @@
-None
-Data Description
-Hypothetical data created by our team on 09-12-26, based on real-life restaurant orders.
+# Data Description
 
-Dataset name
+## Dataset name
 Restaurant_Orders.csv
 
-Source
+## Source
 Hypothetical data created by our team
 
-Purpose
+## Purpose
 The data was made to show orders made by people to a restaurant
 
-Collection steps
-Open google spreadsheet (app).
-Research on real life data.
-Type in realistic inputs for each field.
-Download the file as CSV.
-Save it as Restaurant_Orders.csv.
+## Collection steps
+1. Open google spreadsheet (app).
+2. Research on real life data.
+3. Type in realistic inputs for each field.
+4. Download the file as CSV.
+5. Save it as Restaurant_Orders.csv.
 
-File name and format
+## File name and format
 Restaurant_Orders.csv (CSV)
 
-Number of records
+## Number of records
 30
 
-Field descriptions
+## Field descriptions
 | Field name     | Data type    | Unit | Example    | Description                              |
 | ---            | ---          | ---  | ---        | ---                                      |
 | item_name      | text         | -    | Happy Meal | Name of item ordered                     |
@@ -34,15 +32,16 @@ Field descriptions
 
 
 
-Data checks
-☑ Every field in our Persistent Data Plan is in the dataset.
-☑ There are at least 30 records.
-☑ No blank cells (or the blanks are listed here: ...).
-☑ No Duplicates
-☑ One Format per field
-☑ 5 records check against the source
+## Data checks
+- ☑ Every field in our Persistent Data Plan is in the dataset.
+- ☑ There are at least 30 records.
+- ☑ No blank cells (or the blanks are listed here: ...).
+- ☑ No Duplicates
+- ☑ One Format per field
+- ☑ 5 records check against the source
 
-Findings from the checks
+## Findings from the checks
+
 There are more who hadn’t paid than the people who paid and prices are random, just in the range the items are sold for in real life.
 
 Examining the Dataset
